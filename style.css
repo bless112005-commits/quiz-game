@@ -1,0 +1,10 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: #1f3a93; font-family: "Trebuchet MS", sans-serif; }
+main { width: min(90%, 420px); background: #fff; color: #17213f;
+  padding: 24px; border-radius: 14px; border-bottom: 10px solid #ffc83d; }
+h1 { margin-top: 0; }
+input, button { display: block; width: 100%; box-sizing: border-box;
+  padding: 12px; margin-top: 10px; font: inherit; border-radius: 8px;
+  border: 2px solid #1f3a93; }
+button { background: #fff; color: #17213f; cursor: pointer; }
+button:hover, button:focus-visible { background: #ffc83d; }
